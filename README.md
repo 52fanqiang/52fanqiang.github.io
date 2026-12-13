@@ -18,6 +18,7 @@
 | [机场怎么选？计费、倍率、线路和跑路风险，一篇讲清楚](https://52fanqiang.github.io/jichang-guide/) | 机场和一键 VPN 的区别、计费和倍率、线路类型、怎么避开跑路、试用测什么、客户端怎么选。 |
 | [机场跑路记录：哪些机场跑过路、跑路前有什么信号、跑了以后怎么办](https://52fanqiang.github.io/jichang-paolu/) | 2025 到 2026 年跑路、停运、预警记录，跑路前的信号，跑了以后怎么止损。 |
 | [机场订阅怎么导入？Clash Verge Rev、小火箭、v2rayN、安卓客户端](https://52fanqiang.github.io/dingyue-guide/) | 四个平台的客户端和导入步骤、模式怎么选、导入失败和节点超时怎么办。 |
+| [什么机场能用 ChatGPT、Claude、Gemini？节点地区、住宅 IP、分流规则和封号风险](https://52fanqiang.github.io/jichang-ai/) | ChatGPT、Claude、Gemini 各支持哪些地区，香港节点为什么不行，住宅 IP、固定节点、分流规则、报错对照和封号风险。 |
 
 ## 还在写的
 

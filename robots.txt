@@ -5,3 +5,4 @@ Sitemap: https://52fanqiang.github.io/sitemap.xml
 Sitemap: https://52fanqiang.github.io/jichang-guide/sitemap.xml
 Sitemap: https://52fanqiang.github.io/jichang-paolu/sitemap.xml
 Sitemap: https://52fanqiang.github.io/dingyue-guide/sitemap.xml
+Sitemap: https://52fanqiang.github.io/jichang-ai/sitemap.xml
