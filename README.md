@@ -19,10 +19,7 @@
 | [机场跑路记录：哪些机场跑过路、跑路前有什么信号、跑了以后怎么办](https://52fanqiang.github.io/jichang-paolu/) | 2025 到 2026 年跑路、停运、预警记录，跑路前的信号，跑了以后怎么止损。 |
 | [机场订阅怎么导入？Clash Verge Rev、小火箭、v2rayN、安卓客户端](https://52fanqiang.github.io/dingyue-guide/) | 四个平台的客户端和导入步骤、模式怎么选、导入失败和节点超时怎么办。 |
 | [什么机场能用 ChatGPT、Claude、Gemini？节点地区、住宅 IP、分流规则和封号风险](https://52fanqiang.github.io/jichang-ai/) | ChatGPT、Claude、Gemini 各支持哪些地区，香港节点为什么不行，住宅 IP、固定节点、分流规则、报错对照和封号风险。 |
-
-## 还在写的
-
-- 每周机场动态
+| [机场动态（每周更新）：最近哪些机场节点全挂、联系不上、涨价砍套餐](https://52fanqiang.github.io/jichang-news/) | 每周一次：哪些机场节点全挂、官网打不开、客服失联，哪些在涨价砍套餐，每条写明来源。 |
 
 ## 我自己守的几条规矩
 
